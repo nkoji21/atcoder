@@ -9,8 +9,9 @@ YELLOW='\033[0;33m'
 RED='\033[0;31m'
 RESET='\033[0m'
 
-echo -ne "${BLUE}📝 Select language (go/c/cpp): ${RESET}"
+echo -ne "${BLUE}📝 Select language (cpp/go/c) [cpp]: ${RESET}"
 read lang
+lang=${lang:-cpp}
 
 case "$lang" in
   go)
@@ -24,7 +25,7 @@ case "$lang" in
     ;;
   *)
     echo -e "${RED}❌ Invalid language: ${lang}${RESET}"
-    echo -e "${YELLOW}⚠️  Available: go, c, cpp${RESET}"
+    echo -e "${YELLOW}⚠️  Available: cpp, go, c${RESET}"
     exit 1
     ;;
 esac

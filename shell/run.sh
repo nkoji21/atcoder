@@ -6,7 +6,7 @@ RED='\033[0;31m'
 YELLOW='\033[0;33m'
 RESET='\033[0m'
 
-lang="go"
+lang="cpp"
 if [ -f ./language ]; then
   lang=$(cat ./language)
 fi

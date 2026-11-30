@@ -10,7 +10,7 @@ BLUE='\033[0;34m'
 RESET='\033[0m'
 
 # Determine language
-lang="go"
+lang="cpp"
 if [ -f ./language ]; then
   lang=$(cat ./language)
 fi

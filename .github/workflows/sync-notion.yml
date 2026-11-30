@@ -1,0 +1,42 @@
+name: AtCoder weekly sync
+
+on:
+  schedule:
+    - cron: '0 10 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview changes without writing to Notion
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atcoder-notion-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ATCODER_USER: nkoji21
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Sync
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python scripts/sync_notion.py --dry-run
+          else
+            python scripts/sync_notion.py
+          fi

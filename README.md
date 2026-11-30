@@ -18,9 +18,10 @@ make sc
 
 ### 2. 問題を解く
 
-`main.go` を編集して問題を解く。
+`main.cpp` を編集して問題を解く。
 
 ```sh
+make      # ビルド
 make run  # 実行確認
 ```
 
@@ -31,15 +32,15 @@ make sv
 ```
 
 問題番号（例: `a`）を入力すると：
-- `_result/{contest}/{problem}/main.go` に保存
+- `_result/{contest}/{problem}/main.cpp` に保存
 - 自動でgitコミット
-- `main.go` がテンプレートにリセット
+- `main.cpp` がテンプレートにリセット
 
 ## ディレクトリ構成
 
 ```
 .
-├── main.go          # 作業用ファイル
+├── main.cpp         # 作業用ファイル
 ├── contest          # 現在のコンテスト名
 ├── Makefile         
 ├── shell/
@@ -49,5 +50,5 @@ make sv
 └── _result/         # 解答保存先
     └── {contest}/
         └── {problem}/
-            └── main.go
+            └── main.cpp
 ```

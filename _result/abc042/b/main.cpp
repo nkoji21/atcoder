@@ -1,19 +1,19 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    int N, L;
-    cin >> N >> L;
+  int N, L;
+  cin >> N >> L;
 
-    vector<string> S(N);
+  vector<string> S(N);
 
-    for (int i = 0; i < N; i++) {
-        cin >> S[i];
-    }
+  for (int i = 0; i < N; i++) {
+    cin >> S[i];
+  }
 
-    sort(S.begin(), S.end());
+  sort(S.begin(), S.end());
 
-    for (int i = 0; i < N; i++) {
-        cout << S[i];
-    }
+  for (int i = 0; i < N; i++) {
+    cout << S[i];
+  }
 }

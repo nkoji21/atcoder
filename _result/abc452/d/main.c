@@ -43,11 +43,13 @@ int main(void) {
   size_t m = strlen(T);
 
   // 前計算: next_char_pos[i][c] = 位置 i 以降で文字 c が最初に現れる位置
-  for (int c = 0; c < 26; c++)
+  for (int c = 0; c < 26; c++) {
     next_char_pos[n][c] = n;
+  }
   for (int i = n - 1; i >= 0; i--) {
-    for (int c = 0; c < 26; c++)
+    for (int c = 0; c < 26; c++) {
       next_char_pos[i][c] = next_char_pos[i + 1][c];
+    }
     next_char_pos[i][S[i] - 'a'] = i;
   }
 
@@ -65,10 +67,11 @@ int main(void) {
       pos++;
     }
 
-    if (!found)
+    if (!found) {
       ans += (n - l);
-    else
+    } else {
       ans += (pos - 1 - l);
+    }
   }
 
   printf("%lld\n", ans);

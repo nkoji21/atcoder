@@ -8,4 +8,3 @@ int main() {
   cout << (A != B && B == C ? "Yes\n" : "No\n");
   return 0;
 }
-

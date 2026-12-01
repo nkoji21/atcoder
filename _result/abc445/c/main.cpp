@@ -17,10 +17,11 @@ int main() {
 
   vector<int> ans(N);
   for (int i = N - 1; i >= 0; i--) {
-    if (A[i] == i + 1)
+    if (A[i] == i + 1) {
       ans[i] = A[i];
-    else
+    } else {
       ans[i] = ans[A[i] - 1];
+    }
   }
 
   for (int n : ans) {

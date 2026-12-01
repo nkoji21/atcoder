@@ -38,10 +38,11 @@ static ll cnt_equal(char plus, char minus) {
 
   ll res = 0;
   for (char c : S) {
-    if (c == plus)
+    if (c == plus) {
       cum++;
-    else if (c == minus)
+    } else if (c == minus) {
       cum--;
+    }
     res += cnt[cum];
     cnt[cum]++;
   }
@@ -55,13 +56,14 @@ static ll cnt_all_equal() {
 
   ll res = 0;
   for (char c : S) {
-    if (c == 'A')
+    if (c == 'A') {
       d1++;
-    else if (c == 'B') {
+    } else if (c == 'B') {
       d1--;
       d2++;
-    } else
+    } else {
       d2--;
+    }
 
     res += cnt[{d1, d2}];
     cnt[{d1, d2}]++;

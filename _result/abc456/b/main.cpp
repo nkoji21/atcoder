@@ -30,4 +30,3 @@ int main() {
   cout << fixed << setprecision(6) << (double)ok / 216.0 << endl;
   return 0;
 }
-

@@ -2,14 +2,14 @@
 using namespace std;
 
 int main() {
-    string s;
-    cin >> s;
+  string s;
+  cin >> s;
 
-    string t;
+  string t;
 
-    while (t.size() < 6) {
-        t += s;
-    }
+  while (t.size() < 6) {
+    t += s;
+  }
 
-    cout << t << endl;
+  cout << t << endl;
 }

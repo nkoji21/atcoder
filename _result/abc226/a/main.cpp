@@ -2,9 +2,9 @@
 using namespace std;
 
 int main() {
-    double x;
-    cin >> x;
+  double x;
+  cin >> x;
 
-    int result = round(x);
-    cout << result << endl;
+  int result = round(x);
+  cout << result << endl;
 }

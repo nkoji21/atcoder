@@ -29,10 +29,11 @@ int main() {
   int cur = 0;
 
   for (int i = 0; i < S.size(); i++) {
-    if (i > 0 && S[i] != S[i - 1])
+    if (i > 0 && S[i] != S[i - 1]) {
       cur++;
-    else
+    } else {
       cur = 1;
+    }
 
     ans += cur;
     ans %= MOD;

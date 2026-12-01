@@ -2,19 +2,19 @@
 using namespace std;
 
 int main() {
-    int s,t,x;
-    cin >> s >> t >> x;
-    
-    while (s != t) {
-        s %= 24;
+  int s, t, x;
+  cin >> s >> t >> x;
 
-        if (s == x) {
-            cout << "Yes" << endl;
-            return 0;
-        }
+  while (s != t) {
+    s %= 24;
 
-        s++;
+    if (s == x) {
+      cout << "Yes" << endl;
+      return 0;
     }
-    
-    cout << "No" << endl;
+
+    s++;
+  }
+
+  cout << "No" << endl;
 }

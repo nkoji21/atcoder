@@ -34,7 +34,9 @@ int main() {
   for (char c : S) {
     long long add = 1;
     for (char last : {'a', 'b', 'c'}) {
-      if (last == c) continue;  // 最後に選んだ文字
+      if (last == c) {
+        continue;  // 最後に選んだ文字
+      }
       add += dp[last];
       add %= MOD;
     }

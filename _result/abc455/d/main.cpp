@@ -25,7 +25,9 @@ int main() {
     P--;
 
     top[P] = false;
-    if (to[C] != -1) top[to[C]] = true;
+    if (to[C] != -1) {
+      top[to[C]] = true;
+    }
     to[C] = P;
   }
 

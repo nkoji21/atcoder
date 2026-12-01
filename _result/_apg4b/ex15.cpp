@@ -7,11 +7,11 @@ using namespace std;
 int sum(vector<int> scores) {
   // ここにプログラムを追記
   int sum = 0;
-  
+
   for (int i = 0; i < scores.size(); i++) {
-      sum += scores.at(i);
+    sum += scores.at(i);
   }
-  
+
   return sum;
 }
 

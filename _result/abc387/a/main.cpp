@@ -2,8 +2,8 @@
 using namespace std;
 
 int main() {
-    int a,b;
-    cin >> a >> b;
-    
-    cout << (int)pow(a+b, 2) << endl;
+  int a, b;
+  cin >> a >> b;
+
+  cout << (int)pow(a + b, 2) << endl;
 }

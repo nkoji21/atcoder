@@ -2,16 +2,15 @@
 using namespace std;
 using ll = long long;
 
-int main()
-{
-    int a, b, c;
-    cin >> a >> b >> c;
+int main() {
+  int a, b, c;
+  cin >> a >> b >> c;
 
-    if ((a == b) || (b == c) || (c == a)) {
-        cout << "Yes" << endl;
-    } else {
-        cout << "No" << endl;
-    }
+  if ((a == b) || (b == c) || (c == a)) {
+    cout << "Yes" << endl;
+  } else {
+    cout << "No" << endl;
+  }
 
-    return 0;
+  return 0;
 }

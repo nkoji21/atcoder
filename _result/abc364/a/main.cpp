@@ -2,23 +2,21 @@
 using namespace std;
 
 int main() {
-    int N;
-    cin >> N;
-    
-    string S, tmp = "";
+  int N;
+  cin >> N;
 
-    for (int i = 0; i < N; i++) {
-        
-        cin >> S;
-        
-        if (i != N-1 && S == "sweet" && tmp == "sweet") {
-            cout << "No" << endl;
-            return 0;
-        }
+  string S, tmp = "";
 
-        tmp = S;
-        
+  for (int i = 0; i < N; i++) {
+    cin >> S;
+
+    if (i != N - 1 && S == "sweet" && tmp == "sweet") {
+      cout << "No" << endl;
+      return 0;
     }
 
-    cout << "Yes" << endl;
+    tmp = S;
+  }
+
+  cout << "Yes" << endl;
 }

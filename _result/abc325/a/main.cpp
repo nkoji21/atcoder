@@ -2,8 +2,8 @@
 using namespace std;
 
 int main() {
-    string s;
-    cin >> s;
+  string s;
+  cin >> s;
 
-    cout << s << ' ' << "san" << endl;
+  cout << s << ' ' << "san" << endl;
 }

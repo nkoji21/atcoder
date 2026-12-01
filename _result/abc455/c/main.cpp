@@ -29,7 +29,9 @@ int main() {
   sort(vanish.begin(), vanish.end());
 
   for (int i = 0; i < K; i++) {
-    if (vanish.size() == 0) break;
+    if (vanish.size() == 0) {
+      break;
+    }
     ans -= vanish.back();
     vanish.pop_back();
   }
